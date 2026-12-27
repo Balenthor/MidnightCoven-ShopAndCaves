@@ -14,6 +14,8 @@ Shop & Caves 0.1.0 works on its own. This public beta updates the installer. A v
 
 Use Windows x64, the [.NET 10 Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) and **V Rising dedicated server 1.1.16.0 revision 104769**.
 
+**Check .NET on the PC running setup.** In PowerShell, run `dotnet --list-runtimes`. Look for `Microsoft.NETCore.App 10.0.x` under `C:\Program Files\dotnet\shared\Microsoft.NETCore.App`. Any 10.0 patch works. If the command is missing or the runtime isn't listed, install the [.NET 10 Runtime for Windows x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) and reopen PowerShell. Players joining the server do not need it.
+
 Initialize [BepInExPack 1.733.2](https://thunderstore.io/c/v-rising/p/BepInEx/BepInExPack_V_Rising/v/1.733.2/) by starting and stopping a clean server once. Use [HookDOTS API 1.1.1](https://thunderstore.io/c/v-rising/p/cheesasaurus/HookDOTS_API/v/1.1.1/) and [VampireCommandFramework 0.11.0](https://thunderstore.io/c/v-rising/p/deca/VampireCommandFramework/v/0.11.0/). The launcher checks these prerequisites. Install them before running setup. Use an initialized standard map with a native autosave. Work on a clean copy if your host uses other plugins.
 
 For a new shop, keep the market at **X −1377.5, Z −1782.5**, the five mine sites and their access points clear of claims, structures and characters. A server-owned Heart supports the market without using a player castle slot.
